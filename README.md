@@ -27,7 +27,7 @@ I am a PhD researcher at the **Institute of Mechanics and Machine Design, Opole 
 
 I hold an MBA in Artificial Intelligence and bring a background in fluid mechanics, heat transfer, and CFD alongside my structural work. I have active international collaborations with **NTNU (Norway)** on multiaxial fatigue of Gyroid lattices and **Universidad Politécnica de Madrid** on ML-driven medical lattice design.
 
-As a research tool I am building **GLADE** — a Physics-Informed Gaussian Process topology optimiser for TPMS lattices — bridging the gap between research-grade optimisation and practical AM design workflows.
+I am also developing a protected research-software initiative in AI-assisted computational design. Public details are intentionally limited while the work remains under active development and IP protection.
 
 ---
 
@@ -76,24 +76,18 @@ Fatigue life prediction of L-PBF EOS MS1 tool steel lattice structures — integ
 
 ---
 
-## Featured Project — GLADE
+## Protected Research Software
 
-> **Generative Lattice Architecture Design Engine** · Mesh-free · Data-free · Uncertainty-aware · Apache-2.0
+I am building a private research-software project at the intersection of computational mechanics, AI-assisted modelling, and design automation. The public description is intentionally high level while the work is being developed and protected.
 
-GLADE is a Physics-Informed Gaussian Process (PIGP) topology optimiser for functionally graded Gyroid (TPMS) lattice structures designed for L-PBF workflows.
+Current public framing:
 
-| Capability | Detail |
+| Area | Public description |
 |---|---|
-| Core algorithm | Sparse variational GP · physics residuals as training signal (no FEM, no dataset) |
-| Material model | SIMP (*p* = 3) · Gibson–Ashby scaling for Gyroid (*n* = 2.25) |
-| Fatigue | Goodman · Soderberg · Gerber · ASME-Elliptic evaluated simultaneously |
-| Post-hoc validation | Green–Lagrange + 2nd Piola–Kirchhoff · agree / caution / diverged classification |
-| Uncertainty | Per-point posterior variance on the density field |
-| Stack | FastAPI · PyTorch (MPS/Apple Silicon) · React + Three.js · Docker arm64 |
-
-[→ Repository](https://github.com/abdullahsabea/GLADE_Topology_Optimisation) &nbsp;·&nbsp;
-[→ Science & physics doc](https://github.com/abdullahsabea/GLADE_Topology_Optimisation/blob/main/docs/SCIENCE.tex) &nbsp;·&nbsp;
-[→ Technical reference](https://github.com/abdullahsabea/GLADE_Topology_Optimisation/blob/main/docs/TECHNICAL_REFERENCE.md)
+| Focus | AI-assisted computational design workflows |
+| Domain | Additive manufacturing, fatigue-aware engineering, and research-grade modelling |
+| Status | Active private development |
+| Disclosure | Technical details, repository links, and implementation notes are intentionally withheld |
 
 ---
 
