@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/PhD-Mechanical%20Design%20Engineering-blue?style=flat"/>
   <img src="https://img.shields.io/badge/STER-Best%20PhD%20Student%202025-gold?style=flat&color=FFD700&labelColor=333"/>
   <img src="https://img.shields.io/badge/NAWA-STER%20Internship%20Grant-green?style=flat"/>
+  <img src="https://img.shields.io/badge/NCN-OPUS%20Scholar-informational?style=flat"/>
 </p>
 
 ---
@@ -24,7 +25,7 @@
 
 I am a PhD researcher at the **Institute of Mechanics and Machine Design, Opole University of Technology** (supervised by Prof. Andrzej Kurek), specialising in **fatigue of additively manufactured lattice structures**. My work combines experimental mechanics, finite element analysis (FEA), and machine learning to predict the fatigue performance of 3D-printed metallic components — specifically EOS MS1 maraging tool steel.
 
-I hold an MBA in Artificial Intelligence and bring a background in fluid mechanics, heat transfer, and CFD alongside my structural work. I have active international collaborations with **NTNU (Norway)** on multiaxial fatigue of Gyroid lattices and **Universidad Politécnica de Madrid** on ML-driven medical lattice design.
+I hold an MBA in Artificial Intelligence and bring a background in fluid mechanics, heat transfer, and CFD alongside my structural work. I have an active international collaboration with **Universidad Politécnica de Madrid** on ML-driven medical lattice design.
 
 I am also developing a protected research-software initiative in AI-assisted computational design. Public details are intentionally limited while the work remains under active development and IP protection.
 
@@ -37,6 +38,7 @@ I am also developing a protected research-software initiative in AI-assisted com
 | 🏆 **1st Place — Poster Session** | XXXIX PRMR Conference, Zakopane, Poland (Jan 2026) — fatigue of AM lattice structures |
 | 🎖 **STER Best PhD Student Award 2024–2025** | National Agency for Academic Exchange (NAWA), Poland |
 | 🌍 **STER Internship Grant** | NAWA — international research internship (Nov 2025) |
+| 💰 **OPUS Research Project Scholarship** | National Science Centre (NCN) — 24-month doctoral scholarship |
 | 💰 **Minigrant for Doctoral Research** | RID / Ministry of Science — PLN 15,000 — *"Surface Area Effects on Fatigue Performance of Lattice Structures in 3D Printed EOS MS1 Tool Steel"* |
 | 📚 **Ignacy Łukasiewicz Scholarship** | NAWA — full funding for MSc studies in Poland (2020) |
 
@@ -47,12 +49,12 @@ I am also developing a protected research-software initiative in AI-assisted com
 **PhD focus (Oct 2024 – present) — Opole University of Technology**
 Fatigue life prediction of L-PBF EOS MS1 tool steel lattice structures — integrating experimental testing, FEA numerical modelling, and machine learning for process parameter optimisation and life estimation under complex loading.
 
-**International collaborations**
-- 🇳🇴 **NTNU** — multiaxial fatigue testing of Gyroid lattice structures
+**International collaboration**
 - 🇪🇸 **Universidad Politécnica de Madrid** — experimental testing of medical lattice structures + ML-driven lattice design optimisation
 
 **Previous research**
 - Heat transfer analysis in gas-fired water boiler heat exchangers via 3D ANSYS Fluent modelling (Gdańsk University of Technology, 2021–2022)
+- Dynamic emulator for building energy flexibility — funded NCN OPUS project (Opole, 2024–2025)
 
 ---
 
