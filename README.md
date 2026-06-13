@@ -16,7 +16,6 @@
   <img src="https://img.shields.io/badge/PhD-Mechanical%20Design%20Engineering-blue?style=flat"/>
   <img src="https://img.shields.io/badge/STER-Best%20PhD%20Student%202025-gold?style=flat&color=FFD700&labelColor=333"/>
   <img src="https://img.shields.io/badge/NAWA-STER%20Internship%20Grant-green?style=flat"/>
-  <img src="https://img.shields.io/badge/NCN-OPUS%20Scholar-informational?style=flat"/>
 </p>
 
 ---
@@ -38,7 +37,6 @@ I am also developing a protected research-software initiative in AI-assisted com
 | 🏆 **1st Place — Poster Session** | XXXIX PRMR Conference, Zakopane, Poland (Jan 2026) — fatigue of AM lattice structures |
 | 🎖 **STER Best PhD Student Award 2024–2025** | National Agency for Academic Exchange (NAWA), Poland |
 | 🌍 **STER Internship Grant** | NAWA — international research internship (Nov 2025) |
-| 💰 **OPUS Research Project Scholarship** | National Science Centre (NCN) — 24-month doctoral scholarship |
 | 💰 **Minigrant for Doctoral Research** | RID / Ministry of Science — PLN 15,000 — *"Surface Area Effects on Fatigue Performance of Lattice Structures in 3D Printed EOS MS1 Tool Steel"* |
 | 📚 **Ignacy Łukasiewicz Scholarship** | NAWA — full funding for MSc studies in Poland (2020) |
 
@@ -55,7 +53,6 @@ Fatigue life prediction of L-PBF EOS MS1 tool steel lattice structures — integ
 
 **Previous research**
 - Heat transfer analysis in gas-fired water boiler heat exchangers via 3D ANSYS Fluent modelling (Gdańsk University of Technology, 2021–2022)
-- Dynamic emulator for building energy flexibility — funded NCN OPUS project (Opole, 2024–2025)
 
 ---
 
