@@ -1,155 +1,169 @@
-<h1 align="center">Abdullah El Sabea</h1>
+<div align="center">
 
-<p align="center">
-  <strong>PhD Researcher in Mechanical Design Engineering</strong><br/>
-  Computational Mechanics · Fatigue of Additively Manufactured Metals · AI for Engineering Design
-</p>
+# Abdullah El Sabea
 
-<p align="center">
-  Opole University of Technology · Opole, Poland
-</p>
+### **PhD Researcher in Mechanical Design & Computational Mechanics**
+**Computational Metrology • Fatigue & Damage Mechanics • Scientific AI**
 
-<p align="center">
-  <a href="https://abdullahelsabea.com">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/abdullahelsabea/">LinkedIn</a> ·
-  <a href="https://orcid.org/0009-0008-2352-8277">ORCID</a> ·
-  <a href="mailto:a.el-sabea@po.edu.pl">a.el-sabea@po.edu.pl</a>
-</p>
+[![University](https://img.shields.io/badge/Opole_University_of_Technology-Faculty_of_Mechanical_Engineering-0f4c81?style=flat&logo=academia&logoColor=white)](https://po.edu.pl)
+[![Scholar](https://img.shields.io/badge/NCN_OPUS-Doctoral_Scholar-0f766e?style=flat)](https://www.ncn.gov.pl)
+[![Award](https://img.shields.io/badge/NAWA_STER-Best_PhD_Student_Award-9a3412?style=flat)](https://nawa.gov.pl)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--2352--8277-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-2352-8277)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abdullahelsabea-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullahelsabea/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdullahelsabea.com-24292e?style=flat&logo=safari&logoColor=white)](https://abdullahelsabea.com)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Research-Mechanical%20Design%20Engineering-1f4e79?style=flat"/>
-  <img src="https://img.shields.io/badge/Focus-Fatigue%20%26%20AM%20Lattices-345995?style=flat"/>
-  <img src="https://img.shields.io/badge/Methods-FEA%20%7C%20ML%20%7C%20Experiments-4b5563?style=flat"/>
-  <img src="https://img.shields.io/badge/NCN-OPUS%20Scholar-0f766e?style=flat"/>
-  <img src="https://img.shields.io/badge/NAWA-STER%20Award-9a3412?style=flat"/>
-</p>
+</div>
 
 ---
 
-## Profile
+## 👨‍🔬 Executive Summary
 
-I am a PhD researcher at the **Institute of Mechanics and Machine Design, Opole University of Technology**, supervised by **Prof. Andrzej Kurek**. My research focuses on fatigue-life prediction for **L-PBF EOS MS1 maraging tool steel lattice structures**, combining experimental mechanics, finite element analysis, and machine learning.
+I am a PhD researcher at the **Institute of Mechanics and Machine Design, Opole University of Technology** (supervised by **Prof. Andrzej Kurek**). My doctoral research focuses on fatigue-life prediction for **L-PBF EOS MS1 maraging tool steel lattice structures**, bridging experimental mechanics, nonlinear finite element analysis (FEA), and physics-informed machine learning.
 
-My background spans mechanical design, CAE/FEA, CFD, heat transfer, and scientific computing. I also hold an **MBA in Artificial Intelligence**, which shapes how I approach engineering software, automation, and data-driven modelling for practical research workflows.
-
-I am developing a protected research-software initiative in AI-assisted computational design. Public details are intentionally limited while the work remains under active development and IP protection.
+My expertise spans advanced CAE/FEA, computational mechanics, additive manufacturing optimization, thermal-fluid modeling, and scientific software engineering. I also hold an **MBA in Artificial Intelligence**, which shapes my approach to architecting scalable, reproducible engineering software and AI-driven decision-support pipelines.
 
 ---
 
-## Core Strengths
+## 🔬 Core Research Domains
 
-| Area | What I Bring |
-|---|---|
-| Computational mechanics | FEA, nonlinear solid mechanics, fatigue and damage analysis, structural simulation |
-| Additive manufacturing | L-PBF metallic lattices, EOS MS1 tool steel, surface-area effects, fatigue-oriented design |
-| Scientific machine learning | Physics-informed modelling, Gaussian processes, PyTorch, NumPy/SciPy, data-driven fatigue prediction |
-| Engineering software | Python, FastAPI, React, Docker, MATLAB, LaTeX, reproducible research tooling |
-| CAE and design tools | ANSYS, CalculiX, SOLIDWORKS, ANSYS Fluent, CFD and thermal-fluid modelling |
-| Research execution | Experimental planning, numerical validation, technical writing, publication-ready documentation |
-
----
-
-## Current Research
-
-**PhD focus, Opole University of Technology**
-
-Fatigue life prediction of L-PBF EOS MS1 tool steel lattice structures through experimental testing, FEA numerical modelling, and machine-learning-supported life estimation under complex loading.
-
-**International collaboration**
-
-- **Universidad Politécnica de Madrid** — experimental testing of medical lattice structures and ML-driven lattice design optimisation
-
-**Previous research**
-
-- Heat transfer analysis in gas-fired water boiler heat exchangers using 3D ANSYS Fluent modelling, Gdańsk University of Technology
-- Dynamic emulator for building energy flexibility, funded NCN OPUS project, Opole University of Technology
+```
++-----------------------------------------------------------------------------------+
+|                            RESEARCH FOCUS & SPECIALIZATIONS                       |
+|                                                                                   |
+|  [ Fatigue & Damage Mechanics ]  --> L-PBF EOS MS1 tool steel, multi-axial       |
+|                                      fatigue, S-N/E-N curves, lattice topology.  |
+|                                                                                   |
+|  [ Physics-Informed ML ]        --> Gaussian Process regression, data-efficient  |
+|                                      metamaterial optimization, surrogate FEA.    |
+|                                                                                   |
+|  [ 3D Metrology & Vision ]       --> SVD PCA local frames, 2.5D depth-grid       |
+|                                      volumetric integration, clinical SaaS.       |
+|                                                                                   |
+|  [ Scientific Computing ]       --> High-performance Python, FastAPI, Three.js   |
+|                                      WebGL, MATLAB, Docker, automated CI testing. |
++-----------------------------------------------------------------------------------+
+```
 
 ---
 
-## Recognition and Funding
+## 🚀 Featured Engineering & Research Systems
 
-| Recognition | Details |
-|---|---|
-| **1st Place, Poster Session** | XXXIX PRMR Conference, Zakopane, Poland, Jan 2026 |
-| **STER Best PhD Student Award 2024-2025** | National Agency for Academic Exchange (NAWA), Poland |
-| **STER Internship Grant** | NAWA international research internship, Nov 2025 |
-| **OPUS Research Project Scholarship** | National Science Centre (NCN), 24-month doctoral scholarship |
-| **Minigrant for Doctoral Research** | RID / Ministry of Science, PLN 15,000 |
-| **Ignacy Łukasiewicz Scholarship** | NAWA full funding for MSc studies in Poland |
-
----
-
-## Selected Publications
-
-**Peer-reviewed**
-
-> Dai, Y., Qiu, Y., **El Sabea, A.**, Zielonka, J., Li, Z. (2025).
-> *A comprehensive 6E analysis and optimization of a SOFC-based trigeneration system model for marine applications.*
-> **Energy Conversion and Management: X**, 28, 101327.
-> [DOI: 10.1016/j.ecmx.2025.101327](https://doi.org/10.1016/j.ecmx.2025.101327)
-
-**Preprint**
-
-> **El Sabea, A.**, Baranski, J., Dąbrowski, P. (2024).
-> *The Numerical Analysis of the Heat Transfer Process in Selected Surfaces of the Water Boiler.*
-> TechRxiv. [DOI: 10.36227/techrxiv.171319767.72580674/v1](https://doi.org/10.36227/techrxiv.171319767.72580674/v1)
-
----
-
-## Protected Research Software
-
-I am building a private research-software project at the intersection of computational mechanics, AI-assisted modelling, and design automation.
-
-| Public framing | Status |
-|---|---|
-| AI-assisted computational design workflows | Active private development |
-| Additive manufacturing and fatigue-aware engineering | Technical details withheld during IP evaluation |
-| Research-grade modelling and validation tooling | Public disclosure intentionally limited |
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">🩺 WOUND3D</h3>
+      <p align="center"><strong>Clinical 3D Wound Metrology & Analysis SaaS</strong></p>
+      <p>A validated, multi-tenant clinical decision-support platform for 3D photogrammetric wound analysis, volumetric depth integration, RYB colorimetry, and longitudinal healing tracking.</p>
+      <p><em>Stack: FastAPI, Next.js 16, React Three Fiber, Three.js, SQLModel, PostgreSQL</em></p>
+    </td>
+    <td width="50%">
+      <h3 align="center">⚡ GLADE</h3>
+      <p align="center"><strong>Physics-Informed Lattice Topology Optimizer</strong></p>
+      <p>Physics-Informed Gaussian Process optimizer for functionally graded Gyroid and TPMS metamaterials. Mesh-free, data-free, and uncertainty-aware design for additive manufacturing.</p>
+      <p><em>Stack: PyTorch, NumPy, SciPy, FastAPI, React Three Fiber</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">📐 <a href="https://github.com/abdullahsabea/FatigueDesigner">FatigueDesigner</a></h3>
+      <p align="center"><strong>Parametric 3D Lattice Testing Suite</strong></p>
+      <p>Interactive WebGL platform for designing, parameterizing, and visualizing BCC, FCC, Gyroid, and Diamond lattice specimens for mechanical fatigue testing.</p>
+      <p><em>Stack: Next.js, Three.js, TypeScript, Tailwind CSS</em></p>
+    </td>
+    <td width="50%">
+      <h3 align="center">📝 <a href="https://github.com/abdullahsabea/scientific-manuscript-assistant">Manuscript Assistant</a></h3>
+      <p align="center"><strong>Rigorous STEM Scientific Review Skill</strong></p>
+      <p>An anti-hallucination agentic review skill for STEM researchers enforcing Crossref retraction verification, mathematical consistency, and strict LaTeX preservation.</p>
+      <p><em>Stack: Python, Crossref API, LaTeX AST Parsers</em></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Education
+## 🏆 Honors, Awards & Grants
 
-| Degree | Institution | Period |
-|---|---|---|
-| **PhD, Mechanical Design Engineering** | Opole University of Technology, Poland | Oct 2024 - present |
-| **MBA, Artificial Intelligence** | Talal Abu-Ghazaleh University, Jordan | Oct 2024 - Sep 2025 |
-| **MSc, Mechanical Design Engineering** | Gdańsk University of Technology, Poland | Feb 2021 - Oct 2022 |
-| Pre-Master's Certificate | University of Silesia in Katowice, Poland | Oct 2020 - Jan 2021 |
-| **BEng, Mechanical Engineering** | Beirut Arab University, Lebanon | Sep 2013 - Jun 2018 |
-
----
-
-## Industrial Experience
-
-| Role | Organisation | Period |
-|---|---|---|
-| Application Engineer | Diabatix, Belgium — AI-driven topology optimisation, ColdStream | Jun 2023 - Aug 2023 |
-| Mechanical Design Engineer | Freelance, Poland — CAE, CFD, and FEA consulting | Feb 2020 - May 2023 |
-| Production Engineer Intern | MTM&O Gold Refinery, UAE — structural FEA simulations | Jun 2019 - Sep 2019 |
-| MEP Site Engineer Intern | Climacond Middle East, Lebanon | Aug 2018 - Dec 2018 |
-| Mechanical Engineer Intern | Arabtec-CCC JV, Kazakhstan | Jun 2016 - Jul 2016 |
+* 🥇 **1st Place, Poster Session** : XXXIX PRMR Conference (Zakopane, Poland, Jan 2026)
+* 🏆 **STER Best PhD Student Award (2024-2025)** : National Agency for Academic Exchange (NAWA, Poland)
+* 🌍 **STER International Research Internship Grant** : NAWA Fellow at Universidad Politécnica de Madrid (Nov 2025)
+* 🎓 **OPUS Doctoral Research Fellowship** : National Science Centre (NCN), 24-month funded research fellowship
+* 💰 **Doctoral Research Minigrant (PLN 15,000)** : RID / Polish Ministry of Science
+* 🌟 **Ignacy Łukasiewicz Full Scholarship** : NAWA Full MSc Fellowship in Poland
 
 ---
 
-## Toolbox
+## 📚 Selected Publications & Preprints
 
-<p>
+* **Dai, Y., Qiu, Y., El Sabea, A., Zielonka, J., Li, Z.** (2025).  
+  *A comprehensive 6E analysis and optimization of a SOFC-based trigeneration system model for marine applications.*  
+  **Energy Conversion and Management: X**, 28, 101327.  
+  [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.ecmx.2025.101327-blue.svg)](https://doi.org/10.1016/j.ecmx.2025.101327)
+
+* **El Sabea, A., Barański, J., Dąbrowski, P.** (2024).  
+  *The Numerical Analysis of the Heat Transfer Process in Selected Surfaces of the Water Boiler.*  
+  **TechRxiv Preprint**.  
+  [![DOI](https://img.shields.io/badge/DOI-10.36227%2Ftechrxiv.171319767-blue.svg)](https://doi.org/10.36227/techrxiv.171319767.72580674/v1)
+
+---
+
+## 🛠️ Technical & Scientific Arsenal
+
+<div align="center">
+
+| Domain | Technologies & Methods |
+| :--- | :--- |
+| **Computational Mechanics & CAE** | ANSYS Mechanical, ANSYS Fluent (CFD), SOLIDWORKS, CalculiX, FEA Mesh Optimization, S-N Fatigue Life |
+| **Scientific Machine Learning** | PyTorch, NumPy, SciPy, Gaussian Processes, Physics-Informed ML, Dimensional Metrology |
+| **Full-Stack & Cloud Architecture** | Python 3.11+, FastAPI, Next.js 16 (App Router), TypeScript, Three.js, R3F, PostgreSQL, Docker, Redis |
+| **Academic & Verification Tools** | LaTeX, Git, Crossref REST API, GitHub Actions CI, Pytest, Vitest |
+
+</div>
+
+<br>
+
+<div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Next.js-black?style=flat&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Three.js-049EF4?style=flat&logo=threedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/ANSYS-FFB71B?style=flat&logo=ansys&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat"/>
-  <img src="https://img.shields.io/badge/SOLIDWORKS-BB0000?style=flat"/>
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white"/>
-</p>
+  <img src="https://img.shields.io/badge/SOLIDWORKS-E2231A?style=flat&logo=dassaultsystemes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white"/>
+</div>
 
 ---
 
-## Languages
+## 📈 GitHub Activity & Insights
 
-English (C1, professional) · Arabic (C2, native) · Polish (A2, learning)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=abdullahsabea&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="175" alt="Abdullah's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahsabea&layout=compact&theme=tokyonight&hide_border=true&count_private=true" height="175" alt="Top Languages" />
+</div>
+
+---
+
+## 🎓 Education & International Experience
+
+* 🎓 **PhD in Mechanical Design Engineering** | Opole University of Technology, Poland *(2024 - Present)*
+* 🎓 **MBA in Artificial Intelligence** | Talal Abu-Ghazaleh University, Jordan *(2024 - 2025)*
+* 🎓 **MSc in Mechanical Design Engineering** | Gdańsk University of Technology, Poland *(2021 - 2022)*
+* 🎓 **BEng in Mechanical Engineering** | Beirut Arab University, Lebanon *(2013 - 2018)*
+
+**International Research & Industry:**
+* 🇪🇸 **Universidad Politécnica de Madrid** : International research fellow (Medical lattice structures & ML design)
+* 🇧🇪 **Diabatix (Belgium)** : Application Engineer (AI-driven topology optimization, ColdStream)
+
+---
+
+<div align="center">
+
+### 📬 Connect with Me
+
+[**Portfolio Website**](https://abdullahelsabea.com) • [**LinkedIn**](https://www.linkedin.com/in/abdullahelsabea/) • [**ORCID**](https://orcid.org/0009-0008-2352-8277) • **Email:** `a.el-sabea@po.edu.pl`
+
+<sub>© 2026 Abdullah El Sabea. Built for scientific rigor and open engineering.</sub>
+
+</div>
