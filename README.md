@@ -39,6 +39,9 @@ My expertise spans advanced CAE/FEA, computational solid mechanics, additive man
 |  [ 3D Metrology & Vision ]       --> Photogrammetric surface metrology, 3D        |
 |                                      coordinate frames, clinical decision-support.|
 |                                                                                   |
+|  [ Medical Devices & CFD ]       --> Microfluidic vortex mixers, multiphase foam |
+|                                      dynamics, parametric CAD chamber envelopes.  |
+|                                                                                   |
 |  [ Scientific Computing ]       --> High-performance Python, FastAPI, Three.js   |
 |                                      WebGL, MATLAB, Docker, automated CI testing. |
 +-----------------------------------------------------------------------------------+
@@ -46,23 +49,29 @@ My expertise spans advanced CAE/FEA, computational solid mechanics, additive man
 
 ---
 
-## 🔒 Protected Research Software & IP Initiatives
+## 🔒 Protected Research & Patent-Pending IP Initiatives
 
-> *The following systems represent active proprietary research initiatives under intellectual property evaluation and patent preparation. Detailed mathematical formulations, algorithmic implementations, and source code are strictly private and withheld from public disclosure.*
+> *The following systems represent active proprietary research initiatives under active patent evaluation and intellectual property protection. Detailed mathematical formulations, algorithmic implementations, internal chamber geometries, and source code are strictly private and withheld from public disclosure.*
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="33%">
       <h3 align="center">🩺 WOUND3D</h3>
-      <p align="center"><strong>Clinical 3D Wound Metrology SaaS (Decision Support)</strong></p>
+      <p align="center"><strong>Clinical 3D Wound Metrology SaaS</strong></p>
       <p>A multi-tenant clinical decision-support platform for 3D photogrammetric wound analysis, volumetric depth integration, and longitudinal healing tracking.</p>
-      <p><strong>Status:</strong> <em>Active Private Development • Intellectual Property & Patent Protection</em></p>
+      <p><strong>Status:</strong> <em>Active Private Development • Patent-Pending IP</em></p>
     </td>
-    <td width="50%">
+    <td width="33%">
       <h3 align="center">⚡ GLADE</h3>
-      <p align="center"><strong>Lattice Topology Optimization System</strong></p>
+      <p align="center"><strong>Lattice Topology Optimizer</strong></p>
       <p>Physics-informed optimization framework for functionally graded Gyroid and TPMS lattice metamaterials in additive manufacturing workflows.</p>
-      <p><strong>Status:</strong> <em>Active Private Development • Intellectual Property & Patent Protection</em></p>
+      <p><strong>Status:</strong> <em>Active Private Development • Patent-Pending IP</em></p>
+    </td>
+    <td width="33%">
+      <h3 align="center">🧪 Micro-Mixer Device</h3>
+      <p align="center"><strong>Foam Sclerotherapy Medical Device</strong></p>
+      <p>Computational fluid dynamics (CFD) multi-phase mixing architecture and parametric vortex chamber for standardized sclerotherapy foam generation.</p>
+      <p><strong>Status:</strong> <em>Active Private Development • Active Patent Filing</em></p>
     </td>
   </tr>
 </table>
@@ -126,7 +135,7 @@ My expertise spans advanced CAE/FEA, computational solid mechanics, additive man
 
 | Domain | Technologies & Methods |
 | :--- | :--- |
-| **Computational Mechanics & CAE** | ANSYS Mechanical, ANSYS Fluent (CFD), SOLIDWORKS, CalculiX, FEA Mesh Optimization, S-N Fatigue Life |
+| **Computational Mechanics & CAE** | ANSYS Mechanical, ANSYS Fluent (CFD), OpenFOAM, SOLIDWORKS, CalculiX, FEA Mesh Optimization, S-N Fatigue Life |
 | **Scientific Machine Learning** | PyTorch, NumPy, SciPy, Gaussian Processes, Physics-Informed ML, Dimensional Metrology |
 | **Full-Stack & Cloud Architecture** | Python 3.11+, FastAPI, Next.js 16 (App Router), TypeScript, Three.js, R3F, PostgreSQL, Docker, Redis |
 | **Academic & Verification Tools** | LaTeX, Git, Crossref REST API, GitHub Actions CI, Pytest, Vitest |
