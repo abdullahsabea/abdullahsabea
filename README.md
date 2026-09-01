@@ -18,7 +18,7 @@
 
 ## 👨‍🔬 Executive Summary
 
-I am a PhD researcher at the **Institute of Mechanics and Machine Design, Opole University of Technology** (supervised by **Prof. Andrzej Kurek**). My doctoral research focuses on fatigue-life prediction for **L-PBF EOS MS1 (18Ni300) maraging tool steel lattice structures**, bridging experimental mechanics, multiaxial fatigue analysis, nonlinear finite element analysis (FEA), and physics-informed machine learning.
+I am a PhD researcher at the **Institute of Mechanics and Machine Design, Opole University of Technology** (supervised by **Prof. Andrzej Kurek**). My doctoral research focuses on fatigue-life prediction for **L-PBF EOS MS1 (18Ni300) maraging tool steel lattice structures**, combining experimental testing, multiaxial fatigue modeling, nonlinear finite element analysis (FEA), and data-driven methods.
 
 My expertise spans advanced CAE/FEA, computational solid mechanics, additive manufacturing optimization, thermal-fluid modeling, and scientific software engineering. I also hold an **MBA in Artificial Intelligence**, which shapes my approach to architecting scalable, reproducible engineering software and AI-driven decision-support pipelines.
 
@@ -36,8 +36,8 @@ My expertise spans advanced CAE/FEA, computational solid mechanics, additive man
 |  [ Physics-Informed ML ]        --> Gaussian Process regression, data-efficient  |
 |                                      metamaterial optimization, surrogate FEA.    |
 |                                                                                   |
-|  [ 3D Metrology & Vision ]       --> SVD PCA local frames, 2.5D depth-grid       |
-|                                      volumetric integration, clinical SaaS.       |
+|  [ 3D Metrology & Vision ]       --> Photogrammetric surface metrology, 3D        |
+|                                      coordinate frames, clinical decision-support.|
 |                                                                                   |
 |  [ Scientific Computing ]       --> High-performance Python, FastAPI, Three.js   |
 |                                      WebGL, MATLAB, Docker, automated CI testing. |
@@ -46,23 +46,32 @@ My expertise spans advanced CAE/FEA, computational solid mechanics, additive man
 
 ---
 
-## 🚀 Featured Engineering & Research Systems
+## 🔒 Protected Research Software & IP Initiatives
+
+> *The following systems represent active proprietary research initiatives under intellectual property evaluation and patent preparation. Detailed mathematical formulations, algorithmic implementations, and source code are strictly private and withheld from public disclosure.*
 
 <table>
   <tr>
     <td width="50%">
       <h3 align="center">🩺 WOUND3D</h3>
-      <p align="center"><strong>Clinical 3D Wound Metrology & Analysis SaaS</strong></p>
-      <p>A validated, multi-tenant clinical decision-support platform for 3D photogrammetric wound analysis, volumetric depth integration, RYB colorimetry, and longitudinal healing tracking.</p>
-      <p><em>Stack: FastAPI, Next.js 16, React Three Fiber, Three.js, SQLModel, PostgreSQL</em></p>
+      <p align="center"><strong>Clinical 3D Wound Metrology SaaS (Decision Support)</strong></p>
+      <p>A multi-tenant clinical decision-support platform for 3D photogrammetric wound analysis, volumetric depth integration, and longitudinal healing tracking.</p>
+      <p><strong>Status:</strong> <em>Active Private Development • Intellectual Property & Patent Protection</em></p>
     </td>
     <td width="50%">
       <h3 align="center">⚡ GLADE</h3>
-      <p align="center"><strong>Physics-Informed Lattice Topology Optimizer</strong></p>
-      <p>Physics-Informed Gaussian Process optimizer for functionally graded Gyroid and TPMS metamaterials. Mesh-free, data-free, and uncertainty-aware design for additive manufacturing.</p>
-      <p><em>Stack: PyTorch, NumPy, SciPy, FastAPI, React Three Fiber</em></p>
+      <p align="center"><strong>Lattice Topology Optimization System</strong></p>
+      <p>Physics-informed optimization framework for functionally graded Gyroid and TPMS lattice metamaterials in additive manufacturing workflows.</p>
+      <p><strong>Status:</strong> <em>Active Private Development • Intellectual Property & Patent Protection</em></p>
     </td>
   </tr>
+</table>
+
+---
+
+## 🚀 Featured Open-Source Tools & Skills
+
+<table>
   <tr>
     <td width="50%">
       <h3 align="center">📐 <a href="https://github.com/abdullahsabea/FatigueDesigner">FatigueDesigner</a></h3>
@@ -170,6 +179,6 @@ My expertise spans advanced CAE/FEA, computational solid mechanics, additive man
 
 [**Portfolio Website**](https://abdullahelsabea.com) • [**LinkedIn**](https://www.linkedin.com/in/abdullahelsabea/) • [**ORCID (0009-0008-2352-8277)**](https://orcid.org/0009-0008-2352-8277) • **Email:** `a.el-sabea@po.edu.pl`
 
-<sub>© 2026 Abdullah El Sabea. Built for scientific rigor and open engineering.</sub>
+<sub>© 2026 Abdullah El Sabea. All rights reserved.</sub>
 
 </div>
