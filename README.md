@@ -18,9 +18,9 @@
 
 ## 👨‍🔬 Executive Summary
 
-I am a PhD researcher at the **Institute of Mechanics and Machine Design, Opole University of Technology** (supervised by **Prof. Andrzej Kurek**). My doctoral research focuses on fatigue-life prediction for **L-PBF EOS MS1 maraging tool steel lattice structures**, bridging experimental mechanics, nonlinear finite element analysis (FEA), and physics-informed machine learning.
+I am a PhD researcher at the **Institute of Mechanics and Machine Design, Opole University of Technology** (supervised by **Prof. Andrzej Kurek**). My doctoral research focuses on fatigue-life prediction for **L-PBF EOS MS1 (18Ni300) maraging tool steel lattice structures**, bridging experimental mechanics, multiaxial fatigue analysis, nonlinear finite element analysis (FEA), and physics-informed machine learning.
 
-My expertise spans advanced CAE/FEA, computational mechanics, additive manufacturing optimization, thermal-fluid modeling, and scientific software engineering. I also hold an **MBA in Artificial Intelligence**, which shapes my approach to architecting scalable, reproducible engineering software and AI-driven decision-support pipelines.
+My expertise spans advanced CAE/FEA, computational solid mechanics, additive manufacturing optimization, thermal-fluid modeling, and scientific software engineering. I also hold an **MBA in Artificial Intelligence**, which shapes my approach to architecting scalable, reproducible engineering software and AI-driven decision-support pipelines.
 
 ---
 
@@ -30,8 +30,8 @@ My expertise spans advanced CAE/FEA, computational mechanics, additive manufactu
 +-----------------------------------------------------------------------------------+
 |                            RESEARCH FOCUS & SPECIALIZATIONS                       |
 |                                                                                   |
-|  [ Fatigue & Damage Mechanics ]  --> L-PBF EOS MS1 tool steel, multi-axial       |
-|                                      fatigue, S-N/E-N curves, lattice topology.  |
+|  [ Fatigue & Damage Mechanics ]  --> L-PBF 18Ni300 tool steel, mean stress       |
+|                                      effects, Walker model collapse, S-N curves.  |
 |                                                                                   |
 |  [ Physics-Informed ML ]        --> Gaussian Process regression, data-efficient  |
 |                                      metamaterial optimization, surrogate FEA.    |
@@ -81,28 +81,33 @@ My expertise spans advanced CAE/FEA, computational mechanics, additive manufactu
 
 ---
 
-## 🏆 Honors, Awards & Grants
+## 📚 Selected Publications & Preprints (ORCID Verified)
 
-* 🥇 **1st Place, Poster Session** : XXXIX PRMR Conference (Zakopane, Poland, Jan 2026)
-* 🏆 **STER Best PhD Student Award (2024-2025)** : National Agency for Academic Exchange (NAWA, Poland)
-* 🌍 **STER International Research Internship Grant** : NAWA Fellow at Universidad Politécnica de Madrid (Nov 2025)
-* 🎓 **OPUS Doctoral Research Fellowship** : National Science Centre (NCN), 24-month funded research fellowship
-* 💰 **Doctoral Research Minigrant (PLN 15,000)** : RID / Polish Ministry of Science
-* 🌟 **Ignacy Łukasiewicz Full Scholarship** : NAWA Full MSc Fellowship in Poland
-
----
-
-## 📚 Selected Publications & Preprints
+* **El Sabea, A., Kowalski, M., Kurek, A.** (2026).  
+  *Mean stress effects in laser powder bed fusion 18Ni300 gyroid lattices: Probabilistic fatigue behavior and Walker model collapse.*  
+  **International Journal of Fatigue**, 109934.  
+  [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.ijfatigue.2026.109934-0077b6.svg)](https://doi.org/10.1016/j.ijfatigue.2026.109934)
 
 * **Dai, Y., Qiu, Y., El Sabea, A., Zielonka, J., Li, Z.** (2025).  
   *A comprehensive 6E analysis and optimization of a SOFC-based trigeneration system model for marine applications.*  
   **Energy Conversion and Management: X**, 28, 101327.  
-  [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.ecmx.2025.101327-blue.svg)](https://doi.org/10.1016/j.ecmx.2025.101327)
+  [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.ecmx.2025.101327-0077b6.svg)](https://doi.org/10.1016/j.ecmx.2025.101327)
 
 * **El Sabea, A., Barański, J., Dąbrowski, P.** (2024).  
   *The Numerical Analysis of the Heat Transfer Process in Selected Surfaces of the Water Boiler.*  
   **TechRxiv Preprint**.  
-  [![DOI](https://img.shields.io/badge/DOI-10.36227%2Ftechrxiv.171319767-blue.svg)](https://doi.org/10.36227/techrxiv.171319767.72580674/v1)
+  [![DOI](https://img.shields.io/badge/DOI-10.36227%2Ftechrxiv.171319767-0077b6.svg)](https://doi.org/10.36227/techrxiv.171319767.72580674/v1)
+
+---
+
+## 🏆 Honors, Awards & Grants
+
+* 🥇 **1st Place, Poster Session** : XXXIX PRMR Conference (Zakopane, Poland, Jan 2026)
+* 🏆 **STER Best PhD Student Award (2024-2025)** : Polish National Agency for Academic Exchange (NAWA, Poland)
+* 🌍 **STER International Research Internship Grant** : NAWA Visiting Researcher at Universidad Politécnica de Madrid (Nov 2025)
+* 🎓 **OPUS Doctoral Research Fellowship** : National Science Centre (NCN), 24-month funded research fellowship
+* 💰 **Doctoral Research Minigrant (PLN 15,000)** : RID / Polish Ministry of Science and Higher Education (MNiSW)
+* 🌟 **Ignacy Łukasiewicz Full Scholarship** : NAWA Full MSc Fellowship in Poland
 
 ---
 
@@ -145,7 +150,7 @@ My expertise spans advanced CAE/FEA, computational mechanics, additive manufactu
 
 ---
 
-## 🎓 Education & International Experience
+## 🎓 Education & Affiliations
 
 * 🎓 **PhD in Mechanical Design Engineering** | Opole University of Technology, Poland *(2024 - Present)*
 * 🎓 **MBA in Artificial Intelligence** | Talal Abu-Ghazaleh University, Jordan *(2024 - 2025)*
@@ -153,7 +158,8 @@ My expertise spans advanced CAE/FEA, computational mechanics, additive manufactu
 * 🎓 **BEng in Mechanical Engineering** | Beirut Arab University, Lebanon *(2013 - 2018)*
 
 **International Research & Industry:**
-* 🇪🇸 **Universidad Politécnica de Madrid** : International research fellow (Medical lattice structures & ML design)
+* 🇪🇸 **Universidad Politécnica de Madrid** : Visiting Researcher (Medical lattice structures & ML design)
+* 🇵🇱 **National Science Centre (NCN)** : OPUS Doctoral Researcher
 * 🇧🇪 **Diabatix (Belgium)** : Application Engineer (AI-driven topology optimization, ColdStream)
 
 ---
@@ -162,7 +168,7 @@ My expertise spans advanced CAE/FEA, computational mechanics, additive manufactu
 
 ### 📬 Connect with Me
 
-[**Portfolio Website**](https://abdullahelsabea.com) • [**LinkedIn**](https://www.linkedin.com/in/abdullahelsabea/) • [**ORCID**](https://orcid.org/0009-0008-2352-8277) • **Email:** `a.el-sabea@po.edu.pl`
+[**Portfolio Website**](https://abdullahelsabea.com) • [**LinkedIn**](https://www.linkedin.com/in/abdullahelsabea/) • [**ORCID (0009-0008-2352-8277)**](https://orcid.org/0009-0008-2352-8277) • **Email:** `a.el-sabea@po.edu.pl`
 
 <sub>© 2026 Abdullah El Sabea. Built for scientific rigor and open engineering.</sub>
 
